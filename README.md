@@ -24,7 +24,7 @@ HTML5 Canvas ve JavaScript ile yazdığım 7 mini oyun. Her oyun tek bir HTML do
 |------|-------|
 | [**Invaders**](https://baris-sarii.github.io/browser-games/invaders.html) | 2 dalgayı bitir, boss'u yen. Parmağını sürükle, gemi otomatik ateş eder. |
 | [**Bug Hunt**](https://baris-sarii.github.io/browser-games/bug-hunt.html) | Böcekleri avla, 3 turu geç. |
-| [**Buz Yolu**](https://baris-sarii.github.io/browser-games/buz-yolu.html) | 25 penguenden 15'ini iglüya ulaştır. |
+| [**Buz Yolu**](https://baris-sarii.github.io/browser-games/buz-yolu.html) | 25 penguenden 15'ini igloya ulaştır. |
 | [**Fener**](https://baris-sarii.github.io/browser-games/fener.html) | Şafağa kadar feneri koru. |
 | [**Glitch Raid**](https://baris-sarii.github.io/browser-games/glitch-raid.html) | Glitch botlardan 3 katı temizle. |
 | [**Sürü**](https://baris-sarii.github.io/browser-games/suru.html) | Balık sürünü 25 balığa çıkar. |
