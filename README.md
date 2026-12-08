@@ -18,17 +18,17 @@
 
 ### Tarayıcı oyunları
 
-HTML5 Canvas ve JavaScript ile yazdığım 7 mini oyun. Her oyun tek bir HTML dosyası, kurulum gerekmez. Hepsi [**browser-games**](https://github.com/Baris-Sarii/browser-games) reposunda.
+HTML5 Canvas ve JavaScript ile yazdığım 7 mini oyun. Her oyun tek bir HTML dosyası, kurulum gerekmez. Hepsini [**tarayıcıdan oynayabilirsin**](https://baris-sarii.github.io/browser-games/), kaynak kodları [**browser-games**](https://github.com/Baris-Sarii/browser-games) reposunda.
 
 | Oyun | Hedef |
 |------|-------|
-| [**Invaders**](https://github.com/Baris-Sarii/browser-games/blob/main/invaders.html) | 2 dalgayı bitir, boss'u yen. Parmağını sürükle, gemi otomatik ateş eder. |
-| [**Bug Hunt**](https://github.com/Baris-Sarii/browser-games/blob/main/bug-hunt.html) | Böcekleri avla, 3 turu geç. |
-| [**Buz Yolu**](https://github.com/Baris-Sarii/browser-games/blob/main/buz-yolu.html) | 25 penguenden 15'ini iglüya ulaştır. |
-| [**Fener**](https://github.com/Baris-Sarii/browser-games/blob/main/fener.html) | Şafağa kadar feneri koru. |
-| [**Glitch Raid**](https://github.com/Baris-Sarii/browser-games/blob/main/glitch-raid.html) | Glitch botlardan 3 katı temizle. |
-| [**Sürü**](https://github.com/Baris-Sarii/browser-games/blob/main/suru.html) | Balık sürünü 25 balığa çıkar. |
-| [**Yansıt**](https://github.com/Baris-Sarii/browser-games/blob/main/yansit.html) | 3 dalgayı geç, Kristal Çekirdeği yen. |
+| [**Invaders**](https://baris-sarii.github.io/browser-games/invaders.html) | 2 dalgayı bitir, boss'u yen. Parmağını sürükle, gemi otomatik ateş eder. |
+| [**Bug Hunt**](https://baris-sarii.github.io/browser-games/bug-hunt.html) | Böcekleri avla, 3 turu geç. |
+| [**Buz Yolu**](https://baris-sarii.github.io/browser-games/buz-yolu.html) | 25 penguenden 15'ini iglüya ulaştır. |
+| [**Fener**](https://baris-sarii.github.io/browser-games/fener.html) | Şafağa kadar feneri koru. |
+| [**Glitch Raid**](https://baris-sarii.github.io/browser-games/glitch-raid.html) | Glitch botlardan 3 katı temizle. |
+| [**Sürü**](https://baris-sarii.github.io/browser-games/suru.html) | Balık sürünü 25 balığa çıkar. |
+| [**Yansıt**](https://baris-sarii.github.io/browser-games/yansit.html) | 3 dalgayı geç, Kristal Çekirdeği yen. |
 
 ## 📊 Veri bilimi projeleri
 
