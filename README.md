@@ -12,7 +12,7 @@
 |-------|-------------|-----------|
 | [**Kül Şövalyesi**](https://github.com/Baris-Sarii/kul_sovalyesi) | Rastgele üretilen bölümlerde ilerlediğin 2D roguelite aksiyon platform oyunu. 3 bölge, boss savaşı, parry ve blok, kalıcı güçlendirmeler, 7 silah ve 5 yetenek, tuş atama menüsü. | Unity 6, C# |
 | [**Run Jane Run**](https://github.com/Baris-Sarii/RunJaneRun) | 3 şeritli 3D runner. 3 seviye, boss (DEV ROBOT), engel çeşitleri, güçlendirmeler, mağaza, sonsuz mod, klavye ve dokunmatik kontrol. | Unity 6, C# |
-| **STEEL POWDER** 🚧 | *Geliştirme aşamasında.* Sengoku Japonyası esinli, 3/4 eğik açıdan bakılan 2D aksiyon oyunu. Katanayla mermi sektirir, silahı fırlatıp düşmanı sersemletirsin. Hades gibi oda oda ilerlenir, her oda sonunda buff kartı seçilir. Demo bitince itch.io'da yayınlamayı planlıyorum. | Unity 6, 2D URP, C# |
+| **STEEL POWDER** 🚧 | *Geliştirme aşamasında.* 2D aksiyon oyunu. Detaylar yayına yaklaşınca paylaşılacak. | Unity 6, 2D URP, C# |
 
 > Kül Şövalyesi ve Run Jane Run için **Releases** bölümünden Windows sürümünü indirip hemen oynayabilirsin, Unity kurmana gerek yok.
 
